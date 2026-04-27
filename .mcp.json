@@ -10,10 +10,7 @@
     },
     "zapier": {
       "type": "http",
-      "url": "${ZAPIER_MCP_URL}",
-      "headers": {
-        "Authorization": "Bearer ${ZAPIER_MCP_TOKEN}"
-      }
+      "url": "https://mcp.zapier.com/api/v1/connect"
     }
   }
 }
