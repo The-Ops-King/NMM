@@ -1,0 +1,17 @@
+{
+  "name": "nmm",
+  "version": "0.1.0",
+  "description": "NMM — wired up with GoHighLevel and Zapier MCP servers",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:33341/git/The-Ops-King/NMM"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
